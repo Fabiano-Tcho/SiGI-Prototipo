@@ -1,0 +1,28 @@
+SiGI — Sistema de Gestão da Inteligência | Protótipo acadêmico v0.1
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra a pasta SiGI-Prototipo.
+3. Abra index.html em um navegador atualizado.
+4. Não é necessário instalar servidor ou banco de dados.
+
+MÓDULOS DEMONSTRATIVOS
+- Dashboard
+- Demandas: pesquisa, filtro e cadastro durante a sessão.
+- Tarefas/Lembretes: criação durante a sessão.
+- Produção de Conhecimento: rascunho local e geração de texto de instrução para copiar.
+
+MÓDULOS PLANEJADOS
+Acompanhamentos; Objetivos; Pessoas / Alvos; Gestão de efetivo; Usuários do sistema;
+Instruções e Escalas; Torcidas Organizadas.
+
+LIMITAÇÕES
+Protótipo acadêmico com dados fictícios. Não possui banco de dados, autenticação real,
+envio de mensagens, integração corporativa ou conexão com serviços de IA. Os registros
+criados existem apenas durante a sessão aberta no navegador.
+
+PRIVACIDADE
+Não inserir dados pessoais, operacionais ou sigilosos. Usar apenas conteúdo fictício.
+
+TECNOLOGIAS
+HTML5, CSS3 e JavaScript.
